@@ -1,0 +1,331 @@
+:root {
+  --bg0: #070a12;
+  --bg1: #0b1220;
+  --card: rgba(255, 255, 255, 0.06);
+  --card2: rgba(255, 255, 255, 0.08);
+  --line: rgba(255, 255, 255, 0.12);
+  --text: rgba(255, 255, 255, 0.92);
+  --muted: rgba(255, 255, 255, 0.68);
+  --primary: #7c5cff;
+  --primary2: #2ee9a6;
+  --danger: #ff4d6d;
+  --shadow: 0 18px 55px rgba(0, 0, 0, 0.45);
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family:
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto,
+    Helvetica,
+    Arial;
+  background:
+    radial-gradient(
+      1200px 800px at 15% 15%,
+      rgba(124, 92, 255, 0.35),
+      transparent 55%
+    ),
+    radial-gradient(
+      900px 650px at 85% 25%,
+      rgba(46, 233, 166, 0.25),
+      transparent 55%
+    ),
+    linear-gradient(180deg, var(--bg0), var(--bg1));
+  color: var(--text);
+}
+
+a {
+  color: inherit;
+}
+
+.appShell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.navBar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(14px);
+  background: rgba(7, 10, 18, 0.55);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.navInner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.brandMark {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    135deg,
+    rgba(124, 92, 255, 0.95),
+    rgba(46, 233, 166, 0.85)
+  );
+  font-weight: 900;
+  color: #061017;
+  box-shadow: 0 12px 30px rgba(124, 92, 255, 0.25);
+}
+.brandName {
+  font-weight: 900;
+  letter-spacing: 0.2px;
+  line-height: 1;
+}
+.brandTag {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.navLink {
+  padding: 10px 12px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--muted);
+  border: 1px solid transparent;
+  background: transparent;
+}
+.navLink:hover {
+  border-color: rgba(255, 255, 255, 0.14);
+  color: var(--text);
+}
+.navLinkPrimary {
+  background: linear-gradient(
+    135deg,
+    rgba(124, 92, 255, 0.95),
+    rgba(124, 92, 255, 0.25)
+  );
+  border-color: rgba(124, 92, 255, 0.25);
+  color: #fff;
+}
+.navBtn {
+  cursor: pointer;
+}
+
+.mainWrap {
+  width: 100%;
+  flex: 1;
+}
+.pageCenter {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 28px 18px;
+  display: flex;
+  justify-content: center;
+}
+.card {
+  width: 100%;
+  max-width: 430px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0.04)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.cardHead {
+  padding: 22px 22px 10px;
+}
+.cardTitle {
+  margin: 0;
+  font-size: 22px;
+}
+.cardSub {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.form {
+  padding: 18px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.field input {
+  width: 100%;
+  padding: 12px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(0, 0, 0, 0.18);
+  color: var(--text);
+  outline: none;
+}
+.field input:focus {
+  border-color: rgba(124, 92, 255, 0.55);
+  box-shadow: 0 0 0 4px rgba(124, 92, 255, 0.16);
+}
+.hint {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.55);
+  margin-top: 4px;
+}
+
+.btn {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-weight: 700;
+}
+.btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+.btnPrimary {
+  background: linear-gradient(
+    135deg,
+    rgba(124, 92, 255, 0.98),
+    rgba(46, 233, 166, 0.78)
+  );
+  color: #071018;
+}
+
+.alert {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+}
+.alertError {
+  border-color: rgba(255, 77, 109, 0.45);
+  background: rgba(255, 77, 109, 0.14);
+  color: #ffd6df;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 2px;
+}
+.link {
+  color: #fff;
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.35);
+}
+.link:hover {
+  border-bottom-color: rgba(255, 255, 255, 0.65);
+}
+
+.dashGrid {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 26px 18px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 16px;
+}
+@media (max-width: 900px) {
+  .dashGrid {
+    grid-template-columns: 1fr;
+  }
+  .pageCenter {
+    padding-top: 18px;
+  }
+}
+
+.hero {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.09),
+    rgba(255, 255, 255, 0.04)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: var(--shadow);
+}
+.heroTitle {
+  font-size: 26px;
+  font-weight: 900;
+}
+.heroSub {
+  margin-top: 10px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.dashCard {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: var(--shadow);
+}
+.dashCardTitle {
+  font-weight: 900;
+  margin-bottom: 14px;
+}
+.kv {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.k {
+  color: var(--muted);
+  font-size: 13px;
+}
+.v {
+  font-weight: 700;
+}
+.page {
+  padding: 20px;
+  color: var(--muted);
+}
+
+.dividerTitle {
+  margin-top: 6px;
+  font-weight: 900;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+@media (max-width: 520px) {
+  .twoCol {
+    grid-template-columns: 1fr;
+  }
+}
